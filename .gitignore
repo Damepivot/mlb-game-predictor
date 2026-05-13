@@ -1,0 +1,6 @@
+data/games.csv
+data/starter_cache.json
+model/predictor.pkl
+__pycache__/
+*.pyc
+.DS_Store
